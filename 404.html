@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+    <title>SFJ</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <meta name="theme-color" content="#F7F1E3">
+<link rel="icon" href="/sfj/favicon.ico"/>    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="SFJ">
+    <meta name="theme-color" content="#F7F1E3">
+    <link rel="apple-touch-icon" href="/sfj/icon-180.png">
+    <link rel="manifest" href="/sfj/manifest.json">
+    <link rel="preload" href="/sfj/sql-wasm.js" as="script">
+    <link rel="preload" href="/sfj/sql-wasm.wasm" as="fetch" crossorigin>
+    <style>#sfj-splash{height:100%;display:flex;align-items:center;justify-content:center}#sfj-splash img{width:84px;height:84px;border-radius:19px;box-shadow:0 8px 24px rgba(14,59,39,.25)}</style>
+    <script>(function(){var d=document.documentElement;function f(){d.style.setProperty('--app-h',window.innerHeight+'px')}f();addEventListener('resize',f);addEventListener('orientationchange',function(){setTimeout(f,350)});addEventListener('pageshow',f)})()</script>
+    <style>html,body,#root{height:var(--app-h,100%)}</style>
+    <script>(function(){var p;try{p=localStorage.getItem('sfj:theme')}catch(e){}var d=p==='dark'||((!p||p==='system')&&matchMedia('(prefers-color-scheme: dark)').matches);if(d){document.documentElement.setAttribute('data-theme','dark');var m=document.querySelectorAll('meta[name=theme-color]');for(var i=0;i<m.length;i++)m[i].setAttribute('content','#1B221E')}})()</script>
+    <style>html[data-theme=dark],html[data-theme=dark] body{background:#1B221E;color-scheme:dark}@media (min-width:600px){html[data-theme=dark],html[data-theme=dark] body{background:#121815}html[data-theme=dark] #root{box-shadow:0 0 0 1px #2D3731,0 30px 80px rgba(0,0,0,.45)}}</style>
+    <style>html,body{background:#F7F1E3;overscroll-behavior:none}input,textarea{min-width:0}input:focus,textarea:focus{outline:none}@media (min-width:600px){html,body{background:#E7DDC6}#root{max-width:480px;width:100%;margin:0 auto;box-shadow:0 0 0 1px #E3D7BD,0 30px 80px rgba(80,60,20,.18)}}</style>
+  </head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"><div id="sfj-splash"><img src="/sfj/icon-180.png" alt=""></div></div>
+  <script src="/sfj/_expo/static/js/web/entry-bddc893818459666827dee38878cc178.js" defer></script>
+</body>
+</html>
